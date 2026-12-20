@@ -1,34 +1,143 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#101b2d">
-<meta name="description" content="Production Intelligence Audit — industrial performance, data-driven decisions.">
-<title>Production Intelligence Audit | Industrial Performance</title>
-<style>
-:root{--navy:#101b2d;--navy2:#172943;--ink:#172235;--muted:#68778c;--line:#e3e9f0;--paper:#f5f7fa;--white:#fff;--teal:#12b8a6;--blue:#4c83ef;--amber:#f4b544}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}a{color:inherit;text-decoration:none}.wrap{max-width:1180px;margin:auto;padding:0 26px}.nav{background:#101b2d;color:#fff;border-bottom:1px solid #ffffff18}.navin{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;gap:12px;align-items:center;font-weight:750;letter-spacing:-.3px}.mark{width:38px;height:38px;border-radius:11px;background:linear-gradient(145deg,#21c5b1,#3478e8);display:grid;place-items:center;color:white;font-weight:900;font-size:19px}.brand small{display:block;color:#9eacc0;font-size:10px;letter-spacing:1.7px;font-weight:650}.navlinks{display:flex;gap:28px;color:#c5d0df;font-size:13px}.navlinks a:hover{color:#fff}.navbtn,.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:9px;padding:11px 17px;font-weight:700;font-size:13px;transition:.2s}.navbtn{border:1px solid #ffffff42;color:#fff}.btn.primary{background:var(--teal);color:#062b2a;box-shadow:0 7px 20px #12b8a633}.btn.primary:hover{transform:translateY(-2px);filter:brightness(1.04)}.btn.ghost{border:1px solid #ffffff50;color:#fff}.hero{background:radial-gradient(ellipse at 80% 10%,#24466b 0,transparent 38%),linear-gradient(125deg,#101b2d,#172d49);color:#fff;padding:82px 0 72px;overflow:hidden}.heroGrid{display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center}.eyebrow{display:inline-flex;gap:9px;align-items:center;color:#72e0d2;font-size:11px;letter-spacing:1.8px;font-weight:800;text-transform:uppercase}.dot{width:7px;height:7px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 5px #12b8a622}h1{font-size:clamp(38px,5.1vw,64px);line-height:1.06;letter-spacing:-2.4px;margin:22px 0 20px;max-width:650px}.hero p{color:#bac7d8;font-size:17px;max-width:570px;line-height:1.7}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.heroNote{font-size:11px!important;color:#8497ae!important;margin-top:18px}.visual{background:#fff;border:1px solid #ffffff30;border-radius:18px;padding:18px;box-shadow:0 28px 70px #0005;transform:rotate(1deg)}.dashTop{display:flex;justify-content:space-between;align-items:center;margin-bottom:17px}.dashTop strong{font-size:13px}.sample{font-size:9px;color:#9b6b16;background:#fff5dc;padding:5px 8px;border-radius:5px;font-weight:800;letter-spacing:.7px}.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.kpi{background:#f5f8fb;border:1px solid #eaf0f5;padding:12px;border-radius:10px}.kpi label{font-size:9px;color:#7b8999;display:block}.kpi b{font-size:22px;letter-spacing:-.8px}.up{color:#0e9b86;font-size:9px;font-weight:800}.chart{height:130px;margin-top:13px;background:linear-gradient(180deg,#eef9f8,#fff);border-radius:10px;padding:12px;position:relative;overflow:hidden}.chart svg{width:100%;height:100%}.legend{display:flex;gap:16px;color:#8390a0;font-size:9px;margin-top:8px}.legend i{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:5px;background:#16b8a6}.legend span+span i{background:#4c83ef}.section{padding:76px 0}.section.white{background:#fff}.sectionHead{max-width:690px;margin-bottom:32px}.sectionHead .eyebrow{color:#0e9f91}.sectionHead h2{font-size:clamp(28px,3.5vw,42px);letter-spacing:-1.4px;line-height:1.15;margin:13px 0}.sectionHead p{color:var(--muted);font-size:15px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:23px;min-height:190px}.card .ico{width:39px;height:39px;border-radius:10px;background:#e9f8f6;color:#079989;display:grid;place-items:center;font-size:18px;font-weight:900}.card h3{font-size:16px;margin:16px 0 7px}.card p{color:var(--muted);font-size:13px;margin:0}.split{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.steps{display:grid;gap:17px}.step{display:flex;gap:14px}.num{flex:none;width:30px;height:30px;border-radius:9px;background:#e8f7f5;color:#0c9d8e;display:grid;place-items:center;font-weight:850;font-size:12px}.step b{font-size:14px}.step p{font-size:12px;color:var(--muted);margin:4px 0 0}.panel{background:#101b2d;border-radius:17px;padding:25px;color:#fff;box-shadow:0 18px 45px #14253b20}.panel h3{margin:0 0 5px;font-size:19px}.panel>p{margin:0 0 21px;color:#9aabc0;font-size:12px}.field{margin:15px 0}.field label{display:flex;justify-content:space-between;font-size:11px;color:#c4d0de;margin-bottom:7px}.field output{color:#6ee0d1;font-weight:800}.field input{width:100%;accent-color:var(--teal)}.result{background:#1b304a;border:1px solid #ffffff19;border-radius:12px;padding:15px;margin-top:19px}.result small{color:#a7b7ca;font-size:10px}.result strong{display:block;color:#6ee0d1;font-size:30px;letter-spacing:-1px}.disclaimer{font-size:10px;color:#8fa1b8;margin-top:11px}.proof{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.proof div{border-left:2px solid var(--teal);padding:4px 13px}.proof b{display:block;font-size:21px;letter-spacing:-.7px}.proof span{font-size:11px;color:var(--muted)}.cta{background:linear-gradient(120deg,#112139,#1b3c5c);color:#fff;border-radius:18px;padding:39px;display:flex;justify-content:space-between;gap:25px;align-items:center}.cta h2{font-size:27px;margin:0 0 7px;letter-spacing:-.8px}.cta p{margin:0;color:#b2c1d3;font-size:13px}.footer{background:#0c1625;color:#9aaabd;padding:28px 0;font-size:11px}.footin{display:flex;justify-content:space-between;gap:20px;align-items:center}.footin b{color:#fff}.tag{color:#6cdece}.notice{font-size:10px;color:#9aaabd;margin-top:10px}
-@media(max-width:850px){.heroGrid,.split{grid-template-columns:1fr}.visual{max-width:560px;transform:none}.cards{grid-template-columns:repeat(2,1fr)}.proof{grid-template-columns:repeat(2,1fr)}.navlinks{display:none}.hero{padding:60px 0}.section{padding:58px 0}}
-@media(max-width:560px){.wrap{padding:0 18px}.navin{height:66px}.navbtn{padding:9px 11px;font-size:11px}.brand{font-size:13px}.heroGrid{gap:35px}h1{letter-spacing:-1.6px}.hero p{font-size:15px}.cards{grid-template-columns:1fr}.kpi{padding:9px}.kpi b{font-size:18px}.cta{padding:25px;display:block}.cta .btn{margin-top:18px}.footin{display:block}.footin span{display:block;margin-top:7px}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8fafc">
+  <title>Northstar — Business Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
 </head>
 <body>
-<header class="nav"><div class="wrap navin"><a class="brand" href="#"><span class="mark">PI</span><span>PRODUCTION INTELLIGENCE<small>AUDIT PLATFORM</small></span></a><nav class="navlinks"><a href="#capabilities">Capabilities</a><a href="#method">Methodology</a><a href="#estimator">Impact estimator</a></nav><a class="navbtn" href="#contact">Discuss an audit ↗</a></div></header>
-<main>
-<section class="hero"><div class="wrap heroGrid"><div><div class="eyebrow"><i class="dot"></i> INDUSTRIAL PERFORMANCE, REIMAGINED</div><h1>See the gaps.<br>Unlock your <span style="color:#64dfd0">production</span> potential.</h1><p>A structured view of operational performance—connecting production, equipment, downtime and cost signals to help industrial teams make clearer, faster decisions.</p><div class="actions"><a class="btn primary" href="#estimator">Explore the impact estimator ↗</a><a class="btn ghost" href="#method">How the audit works</a></div><p class="heroNote">A practical framework for turning operational data into an improvement agenda.</p></div>
-<div class="visual" aria-label="Illustrative production dashboard preview"><div class="dashTop"><strong style="color:#172235">Plant performance snapshot</strong><span class="sample">ILLUSTRATIVE DATA</span></div><div class="kpis"><div class="kpi"><label>Production attainment</label><b>86.4%</b><div class="up">↑ 4.2% vs baseline</div></div><div class="kpi"><label>Equipment availability</label><b>91.2%</b><div class="up">↑ 2.8% vs baseline</div></div><div class="kpi"><label>Unplanned downtime</label><b>8.8%</b><div style="color:#c18420;font-size:9px;font-weight:800">↓ 1.6 pts</div></div></div><div class="chart"><svg viewBox="0 0 480 130" preserveAspectRatio="none" role="img" aria-label="Illustrative production trend chart"><defs><linearGradient id="fill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#12b8a6" stop-opacity=".22"/><stop offset="1" stop-color="#12b8a6" stop-opacity="0"/></linearGradient></defs><path d="M0 100 L40 90 L80 94 L120 68 L160 78 L200 52 L240 63 L280 35 L320 48 L360 26 L400 33 L440 13 L480 20 L480 130 L0 130Z" fill="url(#fill)"/><path d="M0 100 L40 90 L80 94 L120 68 L160 78 L200 52 L240 63 L280 35 L320 48 L360 26 L400 33 L440 13 L480 20" fill="none" stroke="#12b8a6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M0 112 L40 106 L80 108 L120 95 L160 101 L200 84 L240 90 L280 78 L320 82 L360 67 L400 74 L440 59 L480 62" fill="none" stroke="#4c83ef" stroke-width="2" stroke-dasharray="5 5"/></svg></div><div class="legend"><span><i></i>Actual output</span><span><i></i>Baseline trend</span></div></div>
-</div></section>
-<section class="section white" id="capabilities"><div class="wrap"><div class="sectionHead"><div class="eyebrow">WHAT WE EXAMINE</div><h2>One operational picture.<br>Four critical perspectives.</h2><p>Bring key production drivers into one clear review so improvement priorities are based on evidence, not guesswork.</p></div><div class="cards"><article class="card"><div class="ico">↗</div><h3>Production performance</h3><p>Review output trends, plan-versus-actual performance, shift patterns and throughput constraints.</p></article><article class="card"><div class="ico">◷</div><h3>Equipment & downtime</h3><p>Understand availability, utilization, breakdown patterns, idle time and maintenance signals.</p></article><article class="card"><div class="ico">₹</div><h3>Cost intelligence</h3><p>Connect operating hours, fuel, material movement and production costs to unit economics.</p></article><article class="card"><div class="ico">⌁</div><h3>Process & bottlenecks</h3><p>Identify process losses, hand-off delays, recurring constraints and improvement opportunities.</p></article><article class="card"><div class="ico">▤</div><h3>Data quality & visibility</h3><p>Assess the reliability, completeness and timeliness of the information used in decisions.</p></article><article class="card"><div class="ico">◎</div><h3>Action roadmap</h3><p>Translate findings into prioritized actions, ownership, measurable targets and review cadence.</p></article></div></div></section>
-<section class="section" id="method"><div class="wrap split"><div><div class="sectionHead"><div class="eyebrow">A CLEARER WAY FORWARD</div><h2>From raw operating data to focused action.</h2><p>The audit framework is designed to move from understanding the current state to agreeing on the next practical improvements.</p></div><div class="steps"><div class="step"><span class="num">01</span><div><b>Understand the operation</b><p>Define production context, operating units, processes and business priorities.</p></div></div><div class="step"><span class="num">02</span><div><b>Review available evidence</b><p>Assess production, equipment, downtime, cost and process information.</p></div></div><div class="step"><span class="num">03</span><div><b>Identify performance gaps</b><p>Highlight trends, exceptions, constraints and opportunities for validation.</p></div></div><div class="step"><span class="num">04</span><div><b>Prioritize the improvement plan</b><p>Set practical actions, owners, measures and a review rhythm.</p></div></div></div></div>
-<div class="panel" id="estimator"><h3>Operational impact estimator</h3><p>Explore how a small improvement can affect annual output value.</p><div class="field"><label for="output">Current annual production value <output id="outputVal">₹5.0 Cr</output></label><input id="output" type="range" min="1" max="50" value="5" step=".5"></div><div class="field"><label for="gain">Illustrative improvement opportunity <output id="gainVal">3%</output></label><input id="gain" type="range" min="1" max="15" value="3" step=".5"></div><div class="result"><small>Potential annual value impact (illustrative)</small><strong id="impact">₹15.0 Lakh</strong><small id="subimpact">Based on selected assumptions, not a forecast.</small></div><div class="disclaimer">For discussion only. Actual results depend on verified operating data, constraints, costs and implementation.</div></div></div></section>
-<section class="section white"><div class="wrap"><div class="sectionHead"><div class="eyebrow">THE OUTCOME</div><h2>A decision-ready view of performance.</h2><p>Designed to help leadership and operating teams align around a shared understanding of where value may be lost—and what to examine next.</p></div><div class="proof"><div><b>01</b><span>Clear baseline</span></div><div><b>02</b><span>Visible performance gaps</span></div><div><b>03</b><span>Prioritized opportunities</span></div><div><b>04</b><span>Action-oriented roadmap</span></div></div></div></section>
-<section class="section" id="contact"><div class="wrap"><div class="cta"><div><h2>Make your next production decision count.</h2><p>Start a conversation about a structured performance audit for your operation.</p></div><a class="btn primary" href="mailto:hello@brotheritsolution.com?subject=Production%20Intelligence%20Audit%20Enquiry">Enquire about an audit ↗</a></div><p class="notice">This preview uses illustrative sample figures and does not connect to a live plant, ERP, sensor, or company database.</p></div></section>
-</main>
-<footer class="footer"><div class="wrap footin"><div><b>PRODUCTION INTELLIGENCE AUDIT</b><div class="tag">Industrial Performance. Data-Driven Decisions.</div></div><span>Powered by <b>Brotheritsolution</b> · © <span id="year"></span></span></div></footer>
-<script>
-const output=document.getElementById('output'),gain=document.getElementById('gain');
-const fmt=n=>new Intl.NumberFormat('en-IN',{maximumFractionDigits:1}).format(n);
-function update(){const v=+output.value,g=+gain.value;document.getElementById('outputVal').textContent='₹'+fmt(v)+' Cr';document.getElementById('gainVal').textContent=fmt(g)+'%';const lakhs=v*100*g/100;document.getElementById('impact').textContent='₹'+fmt(lakhs)+' Lakh';}
-output.addEventListener('input',update);gain.addEventListener('input',update);document.getElementById('year').textContent=new Date().getFullYear();update();
-</script>
-</body></html>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" aria-label="Northstar dashboard">
+        <span class="brand-mark"><i class="bi bi-hexagon-fill"></i><i class="bi bi-lightning-charge-fill"></i></span>
+        <span class="brand-copy"><strong>northstar</strong><small>BUSINESS SUITE</small></span>
+      </a>
+      <div class="workspace-switcher">
+        <div class="workspace-avatar">NS</div>
+        <div class="workspace-copy"><strong>Northstar Studio</strong><small>Business workspace</small></div>
+        <i class="bi bi-chevron-expand ms-auto"></i>
+      </div>
+      <div class="nav-caption">WORKSPACE</div>
+      <nav class="side-nav" aria-label="Main navigation">
+        <a class="nav-link active" href="#dashboard" data-section="Dashboard"><i class="bi bi-grid-1x2"></i><span>Dashboard</span></a>
+        <a class="nav-link" href="#sales" data-section="Sales"><i class="bi bi-receipt"></i><span>Sales</span><span class="nav-count">12</span></a>
+        <a class="nav-link" href="#purchases" data-section="Purchases"><i class="bi bi-bag-check"></i><span>Purchases</span></a>
+        <a class="nav-link" href="#customers" data-section="Customers"><i class="bi bi-people"></i><span>Customers</span></a>
+        <a class="nav-link" href="#suppliers" data-section="Suppliers"><i class="bi bi-truck"></i><span>Suppliers</span></a>
+        <a class="nav-link" href="#inventory" data-section="Products / Inventory"><i class="bi bi-box-seam"></i><span>Products / Inventory</span></a>
+        <a class="nav-link" href="#expenses" data-section="Expenses"><i class="bi bi-wallet2"></i><span>Expenses</span></a>
+        <a class="nav-link" href="#payments" data-section="Payments"><i class="bi bi-credit-card"></i><span>Payments</span></a>
+      </nav>
+      <div class="nav-caption mt-4">INSIGHTS & PREFERENCES</div>
+      <nav class="side-nav">
+        <a class="nav-link" href="#reports" data-section="Reports"><i class="bi bi-bar-chart-line"></i><span>Reports</span></a>
+        <a class="nav-link" href="#settings" data-section="Settings"><i class="bi bi-gear"></i><span>Settings</span></a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="help-card"><div class="help-icon"><i class="bi bi-stars"></i></div><strong>Need a hand?</strong><p>Explore tips to get more from your workspace.</p><button class="btn btn-sm btn-light" id="helpBtn">Explore help <i class="bi bi-arrow-up-right"></i></button></div>
+        <a class="nav-link logout-link" href="#" id="logoutBtn"><i class="bi bi-box-arrow-left"></i><span>Log out</span></a>
+      </div>
+    </aside>
+
+    <div class="main-area">
+      <header class="topbar">
+        <div class="d-flex align-items-center gap-3">
+          <button class="icon-button sidebar-toggle" id="sidebarToggle" aria-label="Toggle sidebar"><i class="bi bi-list"></i></button>
+          <div class="breadcrumb-line"><span>Workspace</span><i class="bi bi-chevron-right"></i><strong id="breadcrumbTitle">Dashboard</strong></div>
+        </div>
+        <div class="topbar-actions">
+          <div class="search-wrap"><i class="bi bi-search"></i><input id="globalSearch" type="search" placeholder="Search anything..." aria-label="Search transactions"><kbd>⌘ K</kbd></div>
+          <button class="icon-button theme-toggle" id="themeToggle" aria-label="Toggle theme"><i class="bi bi-moon"></i></button>
+          <div class="dropdown">
+            <button class="icon-button notification-button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Notifications"><i class="bi bi-bell"></i><span class="notification-dot"></span></button>
+            <div class="dropdown-menu dropdown-menu-end notification-menu">
+              <div class="dropdown-heading"><strong>Notifications</strong><span class="pill-soft">3 new</span></div>
+              <div class="notification-item"><span class="notice-icon warning"><i class="bi bi-exclamation-triangle"></i></span><div><strong>Low stock alert</strong><small>Wireless Mouse is running low.</small><time>10 min ago</time></div></div>
+              <div class="notification-item"><span class="notice-icon success"><i class="bi bi-check2-circle"></i></span><div><strong>Payment received</strong><small>₹24,500 received from Olivia Rhye.</small><time>1 hour ago</time></div></div>
+              <div class="notification-item"><span class="notice-icon info"><i class="bi bi-person-plus"></i></span><div><strong>New customer</strong><small>Esther Howard joined your customers.</small><time>Yesterday</time></div></div>
+              <button class="btn btn-link w-100 text-decoration-none small" id="markReadBtn">Mark all as read</button>
+            </div>
+          </div>
+          <div class="dropdown profile-dropdown">
+            <button class="profile-button" data-bs-toggle="dropdown" aria-expanded="false"><span class="avatar">RS</span><span class="profile-copy"><strong>Rohit Sahu</strong><small>Administrator</small></span><i class="bi bi-chevron-down"></i></button>
+            <ul class="dropdown-menu dropdown-menu-end"><li><a class="dropdown-item" href="#settings"><i class="bi bi-person me-2"></i>My profile</a></li><li><a class="dropdown-item" href="#settings"><i class="bi bi-gear me-2"></i>Settings</a></li><li><hr class="dropdown-divider"></li><li><button class="dropdown-item" id="profileLogout"><i class="bi bi-box-arrow-left me-2"></i>Log out</button></li></ul>
+          </div>
+        </div>
+      </header>
+
+      <main class="content" id="dashboard">
+        <section class="welcome-row">
+          <div><div class="eyebrow"><span class="live-dot"></span> YOUR BUSINESS AT A GLANCE</div><h1>Good evening, Rohit <span class="wave">✦</span></h1><p>Here’s what’s happening with your business today.</p></div>
+          <div class="welcome-actions"><div class="date-chip"><i class="bi bi-calendar3"></i><span id="todayDate"></span></div><button class="btn btn-primary" id="exportBtn"><i class="bi bi-download me-2"></i>Export report</button></div>
+        </section>
+
+        <section class="quick-actions" aria-label="Quick actions">
+          <button class="quick-action primary-quick" data-action="sale"><span><i class="bi bi-plus-lg"></i></span><strong>New sale</strong></button>
+          <button class="quick-action" data-action="customer"><span><i class="bi bi-person-plus"></i></span><strong>Add customer</strong></button>
+          <button class="quick-action" data-action="product"><span><i class="bi bi-box-seam"></i></span><strong>Add product</strong></button>
+          <button class="quick-action" data-action="expense"><span><i class="bi bi-wallet"></i></span><strong>Record expense</strong></button>
+          <button class="quick-action" data-action="report"><span><i class="bi bi-file-earmark-bar-graph"></i></span><strong>Generate report</strong></button>
+        </section>
+
+        <section class="section-heading">
+          <div><h2>Business overview</h2><p>Track your performance and key metrics.</p></div>
+          <div class="period-control"><i class="bi bi-calendar3"></i><select id="periodFilter" aria-label="Date range"><option value="month">This month</option><option value="week">This week</option><option value="quarter">This quarter</option><option value="year">This year</option></select><i class="bi bi-chevron-down"></i></div>
+        </section>
+
+        <section class="stats-grid" id="statsGrid">
+          <article class="stat-card"><div class="stat-top"><span class="stat-label">Total sales</span><span class="stat-icon violet"><i class="bi bi-graph-up-arrow"></i></span></div><div class="stat-value" id="totalSales">₹4,82,500</div><div class="stat-foot"><span class="trend positive"><i class="bi bi-arrow-up-right"></i> 12.8%</span><span>vs. last period</span><div class="sparkline spark-violet"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></article>
+          <article class="stat-card"><div class="stat-top"><span class="stat-label">Total purchases</span><span class="stat-icon blue"><i class="bi bi-bag-check"></i></span></div><div class="stat-value" id="totalPurchases">₹1,76,200</div><div class="stat-foot"><span class="trend positive"><i class="bi bi-arrow-up-right"></i> 8.2%</span><span>vs. last period</span><div class="sparkline spark-blue"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></article>
+          <article class="stat-card"><div class="stat-top"><span class="stat-label">Total revenue</span><span class="stat-icon cyan"><i class="bi bi-currency-rupee"></i></span></div><div class="stat-value" id="totalRevenue">₹4,82,500</div><div class="stat-foot"><span class="trend positive"><i class="bi bi-arrow-up-right"></i> 14.3%</span><span>vs. last period</span><div class="sparkline spark-cyan"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></article>
+          <article class="stat-card"><div class="stat-top"><span class="stat-label">Total expenses</span><span class="stat-icon orange"><i class="bi bi-receipt-cutoff"></i></span></div><div class="stat-value" id="totalExpenses">₹86,450</div><div class="stat-foot"><span class="trend negative"><i class="bi bi-arrow-up-right"></i> 3.1%</span><span>vs. last period</span><div class="sparkline spark-orange"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></article>
+          <article class="stat-card"><div class="stat-top"><span class="stat-label">Net profit</span><span class="stat-icon green"><i class="bi bi-wallet2"></i></span></div><div class="stat-value" id="netProfit">₹2,19,850</div><div class="stat-foot"><span class="trend positive"><i class="bi bi-arrow-up-right"></i> 18.6%</span><span>vs. last period</span><div class="sparkline spark-green"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></article>
+          <article class="stat-card"><div class="stat-top"><span class="stat-label">Total customers</span><span class="stat-icon pink"><i class="bi bi-people"></i></span></div><div class="stat-value" id="totalCustomers">1,284</div><div class="stat-foot"><span class="trend positive"><i class="bi bi-arrow-up-right"></i> 6.4%</span><span>vs. last period</span><div class="sparkline spark-pink"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></article>
+          <article class="stat-card"><div class="stat-top"><span class="stat-label">Pending payments</span><span class="stat-icon red"><i class="bi bi-hourglass-split"></i></span></div><div class="stat-value" id="pendingPayments">₹42,800</div><div class="stat-foot"><span class="trend negative"><i class="bi bi-arrow-down-right"></i> 4.5%</span><span>vs. last period</span><div class="sparkline spark-red"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></article>
+          <article class="stat-card"><div class="stat-top"><span class="stat-label">Available stock</span><span class="stat-icon teal"><i class="bi bi-boxes"></i></span></div><div class="stat-value" id="availableStock">3,642 <small>units</small></div><div class="stat-foot"><span class="trend positive"><i class="bi bi-arrow-up-right"></i> 2.7%</span><span>vs. last period</span><div class="sparkline spark-teal"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></article>
+        </section>
+
+        <section class="analytics-grid">
+          <article class="panel sales-panel"><div class="panel-heading"><div><h3>Sales overview</h3><p>Revenue performance over time</p></div><div class="legend"><span><i class="legend-dot violet-dot"></i>Sales</span><span><i class="legend-dot gray-dot"></i>Purchases</span></div></div><div class="chart-wrap"><canvas id="salesChart" aria-label="Monthly sales overview chart"></canvas></div></article>
+          <article class="panel revenue-panel"><div class="panel-heading"><div><h3>Revenue vs expenses</h3><p>Income and outgoing</p></div><button class="more-button" aria-label="More options"><i class="bi bi-three-dots"></i></button></div><div class="donut-summary"><div class="donut-wrap"><canvas id="revenueChart"></canvas><div class="donut-center"><strong>₹4.82L</strong><small>Total revenue</small></div></div><div class="donut-legend"><div><span><i class="legend-dot violet-dot"></i>Revenue</span><strong>₹4,82,500</strong></div><div><span><i class="legend-dot orange-dot"></i>Expenses</span><strong>₹86,450</strong></div><div><span><i class="legend-dot gray-dot"></i>Purchases</span><strong>₹1,76,200</strong></div></div></div></article>
+          <article class="panel profit-panel"><div class="panel-heading"><div><h3>Profit analysis</h3><p>Monthly net profit trend</p></div><span class="panel-tag"><i class="bi bi-arrow-up-right"></i> 18.6%</span></div><div class="profit-highlight"><strong>₹2,19,850</strong><span>Net profit this month</span></div><div class="chart-wrap profit-chart-wrap"><canvas id="profitChart"></canvas></div></article>
+          <article class="panel category-panel"><div class="panel-heading"><div><h3>Sales by category</h3><p>Product category contribution</p></div><button class="more-button" aria-label="More options"><i class="bi bi-three-dots"></i></button></div><div class="category-chart-wrap"><canvas id="categoryChart"></canvas></div><div class="category-foot"><span><i class="legend-dot violet-dot"></i>Electronics</span><span><i class="legend-dot blue-dot"></i>Accessories</span><span><i class="legend-dot cyan-dot"></i>Services</span><span><i class="legend-dot orange-dot"></i>Others</span></div></article>
+        </section>
+
+        <section class="bottom-grid">
+          <article class="panel transactions-panel"><div class="panel-heading transaction-heading"><div><h3>Recent transactions</h3><p>A snapshot of your latest business activity</p></div><button class="btn btn-outline-primary btn-sm" id="viewAllBtn">View all <i class="bi bi-arrow-up-right ms-1"></i></button></div>
+            <div class="table-tools"><div class="table-search"><i class="bi bi-search"></i><input type="search" id="transactionSearch" placeholder="Search transactions..."></div><select id="typeFilter" class="filter-select"><option value="all">All types</option><option value="Sale">Sales</option><option value="Purchase">Purchases</option><option value="Expense">Expenses</option></select><select id="statusFilter" class="filter-select"><option value="all">All statuses</option><option value="Paid">Paid</option><option value="Pending">Pending</option></select></div>
+            <div class="table-responsive"><table class="table transaction-table align-middle"><thead><tr><th>TRANSACTION</th><th>DATE</th><th>NAME</th><th>TYPE</th><th>AMOUNT</th><th>STATUS</th><th></th></tr></thead><tbody id="transactionBody"></tbody></table></div>
+            <div class="table-footer"><span id="tableCount">Showing 1–5 of 8 transactions</span><div class="pagination-controls"><button id="prevPage" aria-label="Previous page"><i class="bi bi-chevron-left"></i></button><span id="pageNumber">1 / 2</span><button id="nextPage" aria-label="Next page"><i class="bi bi-chevron-right"></i></button></div></div>
+          </article>
+          <article class="panel activity-panel"><div class="panel-heading"><div><h3>Recent activity</h3><p>Latest updates from your workspace</p></div><button class="more-button" aria-label="More options"><i class="bi bi-three-dots"></i></button></div><div class="activity-list" id="activityList">
+            <div class="activity-item"><span class="activity-icon purple"><i class="bi bi-person-plus"></i></span><div><strong>New customer added</strong><p>Esther Howard was added to your customer list.</p><time>Today, 10:42 AM</time></div></div>
+            <div class="activity-item"><span class="activity-icon green"><i class="bi bi-currency-rupee"></i></span><div><strong>Payment received</strong><p>₹24,500 payment received from Olivia Rhye.</p><time>Today, 09:18 AM</time></div></div>
+            <div class="activity-item"><span class="activity-icon blue"><i class="bi bi-receipt"></i></span><div><strong>New sale generated</strong><p>Invoice #INV-2026-084 was created.</p><time>Yesterday, 04:35 PM</time></div></div>
+            <div class="activity-item"><span class="activity-icon orange"><i class="bi bi-exclamation-triangle"></i></span><div><strong>Low stock alert</strong><p>Wireless Mouse has only 4 units left.</p><time>Yesterday, 11:20 AM</time></div></div>
+          </div><button class="activity-link" id="activityViewBtn">View activity history <i class="bi bi-arrow-right"></i></button></article>
+        </section>
+        <footer class="page-footer"><span>© 2026 Northstar Business Suite</span><span>Made for better business decisions <i class="bi bi-heart-fill"></i></span></footer>
+      </main>
+    </div>
+  </div>
+
+  <!-- Action modal -->
+  <div class="modal fade" id="actionModal" tabindex="-1" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+      <div class="modal-header"><div><span class="modal-eyebrow">WORKSPACE ACTION</span><h5 class="modal-title" id="modalTitle">Create new sale</h5></div><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
+      <form id="actionForm"><div class="modal-body"><div id="modalFields"></div></div><div class="modal-footer"><button type="button" class="btn btn-light" data-bs-dismiss="modal">Cancel</button><button type="submit" class="btn btn-primary" id="saveActionBtn">Save record <i class="bi bi-arrow-right ms-1"></i></button></div></form>
+    </div></div>
+  </div>
+  <div class="toast-container position-fixed bottom-0 end-0 p-3"><div id="appToast" class="toast border-0" role="status" aria-live="polite" aria-atomic="true"><div class="d-flex"><div class="toast-body"><i class="bi bi-check-circle-fill me-2"></i><span id="toastMessage">Saved successfully.</span></div><button type="button" class="btn-close me-2 m-auto" data-bs-dismiss="toast"></button></div></div></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>
